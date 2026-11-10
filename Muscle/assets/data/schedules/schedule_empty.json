@@ -49884,7 +49884,2263 @@
                           ]
                       }
                   }
-              }
+              },
+            "week 11": {
+                "workout 1": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "BARBELL SQUAT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "PULLUP",
+                            "DIP"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201"
+                        ],
+                        "rest": [
+                            "180",
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "MODIFIED V SIT",
+                            "KNEE UP",
+                            "CURLUP HANDS ON OPPOSITE SHOULDERS AND TWIST",
+                            "RUSSIAN TWIST MEDICINE BALL IN HANDS",
+                            "SIDE RAISE HANDS ON FOREHEAD ELBOWS IN"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-20",
+                            "10-20",
+                            "10-20",
+                            "15-20",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "10*",
+                            "20*",
+                            "20*",
+                            "101",
+                            "10*"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 2": {
+                    "circuit 1": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL BENCH PRESS INCLINE",
+                            "BARBELL BEND OVER ROW WIDE GRIP LOW BAR"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "SEATED CALF RAISE",
+                            "BARBELL SHRUG EXPLOSIVE FROM HANG ABOVE KNEES"
+                        ],
+                        "warmup sets": [
+                            "1",
+                            "1"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10-12",
+                            "8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-12",
+                            "10-12"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "10*"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "controlled AB circuit",
+                        "name": [
+                            "KNEE UP",
+                            "CURLUP ARMS STRAIGHT AND PARALLEL TO FLOOR",
+                            "LATERAL LEG LOWERING",
+                            "SIDE RAISE",
+                            "PUSHUP HOLD LIFT LEG THEN ARM"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10",
+                            "10",
+                            "10",
+                            "10",
+                            "10"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "303",
+                            "303",
+                            "303",
+                            "303",
+                            "5-sec hold"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 3": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "DEADLIFT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL SEATED SHOULDER PRESS",
+                            "EZBAR PREACHER CURL"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "2"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "KNEE UP INCLINE",
+                            "BARBELL ROLLOUT",
+                            "SIDE RAISE ON ROMAN CHAIR",
+                            "RUSSIAN TWIST FEET ANCHORED WEIGHT IN HANDS",
+                            "CURLUP LEGS IN AIR WEIGHT ON CHEST"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-15",
+                            "10-15",
+                            "10-15",
+                            "15-15",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201",
+                            "201",
+                            "202",
+                            "201"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                }
+            },
+            "week 12": {
+                "workout 1": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "BARBELL SQUAT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "PULLUP",
+                            "DIP"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201"
+                        ],
+                        "rest": [
+                            "180",
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "MODIFIED V SIT",
+                            "KNEE UP",
+                            "CURLUP HANDS ON OPPOSITE SHOULDERS AND TWIST",
+                            "RUSSIAN TWIST MEDICINE BALL IN HANDS",
+                            "SIDE RAISE HANDS ON FOREHEAD ELBOWS IN"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-20",
+                            "10-20",
+                            "10-20",
+                            "15-20",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "10*",
+                            "20*",
+                            "20*",
+                            "101",
+                            "10*"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 2": {
+                    "circuit 1": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL BENCH PRESS INCLINE",
+                            "BARBELL BEND OVER ROW WIDE GRIP LOW BAR"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "SEATED CALF RAISE",
+                            "BARBELL SHRUG EXPLOSIVE FROM HANG ABOVE KNEES"
+                        ],
+                        "warmup sets": [
+                            "1",
+                            "1"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10-12",
+                            "8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-12",
+                            "10-12"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "10*"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "controlled AB circuit",
+                        "name": [
+                            "KNEE UP",
+                            "CURLUP ARMS STRAIGHT AND PARALLEL TO FLOOR",
+                            "LATERAL LEG LOWERING",
+                            "SIDE RAISE",
+                            "PUSHUP HOLD LIFT LEG THEN ARM"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10",
+                            "10",
+                            "10",
+                            "10",
+                            "10"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "303",
+                            "303",
+                            "303",
+                            "303",
+                            "5-sec hold"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 3": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "DEADLIFT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL SEATED SHOULDER PRESS",
+                            "EZBAR PREACHER CURL"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "2"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "KNEE UP INCLINE",
+                            "BARBELL ROLLOUT",
+                            "SIDE RAISE ON ROMAN CHAIR",
+                            "RUSSIAN TWIST FEET ANCHORED WEIGHT IN HANDS",
+                            "CURLUP LEGS IN AIR WEIGHT ON CHEST"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-15",
+                            "10-15",
+                            "10-15",
+                            "15-15",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201",
+                            "201",
+                            "202",
+                            "201"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                }
+            },
+            "week 13": {
+                "workout 1": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "BARBELL SQUAT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "PULLUP",
+                            "DIP"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201"
+                        ],
+                        "rest": [
+                            "180",
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "MODIFIED V SIT",
+                            "KNEE UP",
+                            "CURLUP HANDS ON OPPOSITE SHOULDERS AND TWIST",
+                            "RUSSIAN TWIST MEDICINE BALL IN HANDS",
+                            "SIDE RAISE HANDS ON FOREHEAD ELBOWS IN"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-20",
+                            "10-20",
+                            "10-20",
+                            "15-20",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "10*",
+                            "20*",
+                            "20*",
+                            "101",
+                            "10*"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 2": {
+                    "circuit 1": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL BENCH PRESS INCLINE",
+                            "BARBELL BEND OVER ROW WIDE GRIP LOW BAR"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "SEATED CALF RAISE",
+                            "BARBELL SHRUG EXPLOSIVE FROM HANG ABOVE KNEES"
+                        ],
+                        "warmup sets": [
+                            "1",
+                            "1"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10-12",
+                            "8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-12",
+                            "10-12"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "10*"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0"
+                            ],
+                            [
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "controlled AB circuit",
+                        "name": [
+                            "KNEE UP",
+                            "CURLUP ARMS STRAIGHT AND PARALLEL TO FLOOR",
+                            "LATERAL LEG LOWERING",
+                            "SIDE RAISE",
+                            "PUSHUP HOLD LIFT LEG THEN ARM"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10",
+                            "10",
+                            "10",
+                            "10",
+                            "10"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "303",
+                            "303",
+                            "303",
+                            "303",
+                            "5-sec hold"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                },
+                "workout 3": {
+                    "circuit 1": {
+                        "type": "straight sets",
+                        "name": [
+                            "DEADLIFT"
+                        ],
+                        "warmup sets": [
+                            "3"
+                        ],
+                        "warmup sets done": [
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "3"
+                        ],
+                        "work sets done": [
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211"
+                        ],
+                        "rest": [
+                            "180"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 2": {
+                        "type": "alternated with full\nrecovery between sets",
+                        "name": [
+                            "BARBELL SEATED SHOULDER PRESS",
+                            "EZBAR PREACHER CURL"
+                        ],
+                        "warmup sets": [
+                            "3",
+                            "2"
+                        ],
+                        "warmup sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "warmup reps": [
+                            "10/8/6",
+                            "10/8"
+                        ],
+                        "warmup reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work sets": [
+                            "4",
+                            "4"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "4/4/8/15",
+                            "4/4/8/15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "211",
+                            "211"
+                        ],
+                        "rest": [
+                            "Full recovery",
+                            "Full recovery"
+                        ],
+                        "warmup kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0",
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    },
+                    "circuit 3": {
+                        "type": "fast AB circuit",
+                        "name": [
+                            "KNEE UP INCLINE",
+                            "BARBELL ROLLOUT",
+                            "SIDE RAISE ON ROMAN CHAIR",
+                            "RUSSIAN TWIST FEET ANCHORED WEIGHT IN HANDS",
+                            "CURLUP LEGS IN AIR WEIGHT ON CHEST"
+                        ],
+                        "warmup sets": [],
+                        "warmup sets done": [],
+                        "warmup reps": [],
+                        "warmup reps done": [],
+                        "work sets": [
+                            "2",
+                            "2",
+                            "2",
+                            "2",
+                            "2"
+                        ],
+                        "work sets done": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "0"
+                        ],
+                        "work reps": [
+                            "10-15",
+                            "10-15",
+                            "10-15",
+                            "15-15",
+                            "10-15"
+                        ],
+                        "work reps done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ],
+                        "tempo": [
+                            "201",
+                            "201",
+                            "201",
+                            "202",
+                            "201"
+                        ],
+                        "rest": [
+                            "0",
+                            "0",
+                            "0",
+                            "0",
+                            "60-120"
+                        ],
+                        "warmup kilos done": [],
+                        "work kilos done": [
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ],
+                            [
+                                "0",
+                                "0"
+                            ]
+                        ]
+                    }
+                }
+            }
         }
     }
 }

@@ -15,7 +15,7 @@ class EMail:
     def __init__(self, page: ft.Page, attachment):
 
         self.sender_email = 'george.dimitriadis.android@gmail.com'
-        self.password ='jcmt tuxe wykt ytuk'
+        self.password ='nxde gpmf yrxe feqe'
         self.smtp_server = 'smtp.gmail.com'
         self.smtp_port = '587'
         self.receiver_email = self.sender_email
